@@ -1,0 +1,451 @@
+Cluster Standout Variable Analysis
+==================================================
+
+Cluster 1:
+----------------------------------------
+HDI_2021:
+  Cluster Mean   : 0.612
+  Overall Mean   : 0.654
+  Difference     : -0.041
+  Z-Score        : -0.513
+
+HVI:
+  Cluster Mean   : 1.318
+  Overall Mean   : 0.032
+  Difference     : 1.286
+  Z-Score        : 0.489
+
+Agricultural Land:
+  Cluster Mean   : 0.641
+  Overall Mean   : 0.510
+  Difference     : 0.131
+  Z-Score        : 0.488
+
+Income:
+  Cluster Mean   : 265.810
+  Overall Mean   : 300.001
+  Difference     : -34.191
+  Z-Score        : -0.483
+
+Forest Cover:
+  Cluster Mean   : 0.067
+  Overall Mean   : 0.131
+  Difference     : -0.064
+  Z-Score        : -0.326
+
+Percent Agriculture:
+  Cluster Mean   : 44.679
+  Overall Mean   : 38.262
+  Difference     : 6.417
+  Z-Score        : 0.302
+
+Employment:
+  Cluster Mean   : 92.020
+  Overall Mean   : 91.022
+  Difference     : 0.997
+  Z-Score        : 0.291
+
+Area_SQKM:
+  Cluster Mean   : 126.196
+  Overall Mean   : 179.621
+  Difference     : -53.426
+  Z-Score        : -0.259
+
+Household Size:
+  Cluster Mean   : 4.466
+  Overall Mean   : 4.314
+  Difference     : 0.152
+  Z-Score        : 0.248
+
+Households:
+  Cluster Mean   : 8807.592
+  Overall Mean   : 16152.941
+  Difference     : -7345.349
+  Z-Score        : -0.209
+
+Labor Force:
+  Cluster Mean   : 23344.330
+  Overall Mean   : 42394.853
+  Difference     : -19050.523
+  Z-Score        : -0.207
+
+Market Count:
+  Cluster Mean   : 0.237
+  Overall Mean   : 0.550
+  Difference     : -0.313
+  Z-Score        : -0.204
+
+Population:
+  Cluster Mean   : 38663.850
+  Overall Mean   : 66727.812
+  Difference     : -28063.962
+  Z-Score        : -0.203
+
+Food Supply Demand Ratio:
+  Cluster Mean   : 0.018
+  Overall Mean   : 0.002
+  Difference     : 0.016
+  Z-Score        : 0.193
+
+Agricultural Cooperative Count:
+  Cluster Mean   : 1.081
+  Overall Mean   : 1.545
+  Difference     : -0.465
+  Z-Score        : -0.165
+
+Computed Production:
+  Cluster Mean   : 71652.931
+  Overall Mean   : 100418.215
+  Difference     : -28765.284
+  Z-Score        : -0.154
+
+Agricultural Tenure:
+  Cluster Mean   : 20.825
+  Overall Mean   : 21.497
+  Difference     : -0.672
+  Z-Score        : -0.125
+
+Insured Farmers:
+  Cluster Mean   : 1726.875
+  Overall Mean   : 1710.182
+  Difference     : 16.693
+  Z-Score        : 0.009
+
+Cluster 2:
+----------------------------------------
+Forest Cover:
+  Cluster Mean   : 0.409
+  Overall Mean   : 0.131
+  Difference     : 0.278
+  Z-Score        : 1.424
+
+Area_SQKM:
+  Cluster Mean   : 450.151
+  Overall Mean   : 179.621
+  Difference     : 270.530
+  Z-Score        : 1.313
+
+Agricultural Land:
+  Cluster Mean   : 0.262
+  Overall Mean   : 0.510
+  Difference     : -0.249
+  Z-Score        : -0.924
+
+Computed Production:
+  Cluster Mean   : 261748.813
+  Overall Mean   : 100418.215
+  Difference     : 161330.598
+  Z-Score        : 0.866
+
+Percent Agriculture:
+  Cluster Mean   : 50.882
+  Overall Mean   : 38.262
+  Difference     : 12.619
+  Z-Score        : 0.594
+
+Agricultural Tenure:
+  Cluster Mean   : 24.259
+  Overall Mean   : 21.497
+  Difference     : 2.761
+  Z-Score        : 0.512
+
+Insured Farmers:
+  Cluster Mean   : 2589.149
+  Overall Mean   : 1710.182
+  Difference     : 878.967
+  Z-Score        : 0.466
+
+HDI_2021:
+  Cluster Mean   : 0.619
+  Overall Mean   : 0.654
+  Difference     : -0.035
+  Z-Score        : -0.427
+
+Income:
+  Cluster Mean   : 274.994
+  Overall Mean   : 300.001
+  Difference     : -25.007
+  Z-Score        : -0.353
+
+Employment:
+  Cluster Mean   : 92.131
+  Overall Mean   : 91.022
+  Difference     : 1.108
+  Z-Score        : 0.323
+
+Market Count:
+  Cluster Mean   : 0.331
+  Overall Mean   : 0.550
+  Difference     : -0.218
+  Z-Score        : -0.142
+
+Labor Force:
+  Cluster Mean   : 30912.079
+  Overall Mean   : 42394.853
+  Difference     : -11482.774
+  Z-Score        : -0.125
+
+Households:
+  Cluster Mean   : 11935.861
+  Overall Mean   : 16152.941
+  Difference     : -4217.080
+  Z-Score        : -0.120
+
+Population:
+  Cluster Mean   : 50379.440
+  Overall Mean   : 66727.812
+  Difference     : -16348.372
+  Z-Score        : -0.118
+
+Food Supply Demand Ratio:
+  Cluster Mean   : 0.012
+  Overall Mean   : 0.002
+  Difference     : 0.010
+  Z-Score        : 0.118
+
+Agricultural Cooperative Count:
+  Cluster Mean   : 1.877
+  Overall Mean   : 1.545
+  Difference     : 0.332
+  Z-Score        : 0.118
+
+Household Size:
+  Cluster Mean   : 4.354
+  Overall Mean   : 4.314
+  Difference     : 0.040
+  Z-Score        : 0.066
+
+HVI:
+  Cluster Mean   : 0.198
+  Overall Mean   : 0.032
+  Difference     : 0.166
+  Z-Score        : 0.063
+
+Cluster 3:
+----------------------------------------
+HDI_2021:
+  Cluster Mean   : 0.731
+  Overall Mean   : 0.654
+  Difference     : 0.077
+  Z-Score        : 0.957
+
+Income:
+  Cluster Mean   : 359.040
+  Overall Mean   : 300.001
+  Difference     : 59.040
+  Z-Score        : 0.835
+
+Percent Agriculture:
+  Cluster Mean   : 22.700
+  Overall Mean   : 38.262
+  Difference     : -15.562
+  Z-Score        : -0.733
+
+HVI:
+  Cluster Mean   : -1.845
+  Overall Mean   : 0.032
+  Difference     : -1.876
+  Z-Score        : -0.713
+
+Employment:
+  Cluster Mean   : 88.970
+  Overall Mean   : 91.022
+  Difference     : -2.052
+  Z-Score        : -0.598
+
+Household Size:
+  Cluster Mean   : 4.075
+  Overall Mean   : 4.314
+  Difference     : -0.239
+  Z-Score        : -0.391
+
+Area_SQKM:
+  Cluster Mean   : 99.268
+  Overall Mean   : 179.621
+  Difference     : -80.353
+  Z-Score        : -0.390
+
+Forest Cover:
+  Cluster Mean   : 0.071
+  Overall Mean   : 0.131
+  Difference     : -0.060
+  Z-Score        : -0.307
+
+Computed Production:
+  Cluster Mean   : 47974.141
+  Overall Mean   : 100418.215
+  Difference     : -52444.074
+  Z-Score        : -0.281
+
+Insured Farmers:
+  Cluster Mean   : 1220.439
+  Overall Mean   : 1710.182
+  Difference     : -489.743
+  Z-Score        : -0.260
+
+Agricultural Cooperative Count:
+  Cluster Mean   : 2.021
+  Overall Mean   : 1.545
+  Difference     : 0.476
+  Z-Score        : 0.169
+
+Agricultural Land:
+  Cluster Mean   : 0.471
+  Overall Mean   : 0.510
+  Difference     : -0.039
+  Z-Score        : -0.144
+
+Market Count:
+  Cluster Mean   : 0.760
+  Overall Mean   : 0.550
+  Difference     : 0.210
+  Z-Score        : 0.137
+
+Food Supply Demand Ratio:
+  Cluster Mean   : -0.008
+  Overall Mean   : 0.002
+  Difference     : -0.010
+  Z-Score        : -0.120
+
+Labor Force:
+  Cluster Mean   : 51507.025
+  Overall Mean   : 42394.853
+  Difference     : 9112.172
+  Z-Score        : 0.099
+
+Households:
+  Cluster Mean   : 19606.172
+  Overall Mean   : 16152.941
+  Difference     : 3453.231
+  Z-Score        : 0.098
+
+Agricultural Tenure:
+  Cluster Mean   : 20.995
+  Overall Mean   : 21.497
+  Difference     : -0.502
+  Z-Score        : -0.093
+
+Population:
+  Cluster Mean   : 79240.082
+  Overall Mean   : 66727.812
+  Difference     : 12512.270
+  Z-Score        : 0.091
+
+Cluster 4:
+----------------------------------------
+Households:
+  Cluster Mean   : 221449.538
+  Overall Mean   : 16152.941
+  Difference     : 205296.597
+  Z-Score        : 5.839
+
+Labor Force:
+  Cluster Mean   : 578105.654
+  Overall Mean   : 42394.853
+  Difference     : 535710.801
+  Z-Score        : 5.822
+
+Population:
+  Cluster Mean   : 867255.192
+  Overall Mean   : 66727.812
+  Difference     : 800527.380
+  Z-Score        : 5.796
+
+Market Count:
+  Cluster Mean   : 8.500
+  Overall Mean   : 0.550
+  Difference     : 7.950
+  Z-Score        : 5.184
+
+Food Supply Demand Ratio:
+  Cluster Mean   : -0.403
+  Overall Mean   : 0.002
+  Difference     : -0.406
+  Z-Score        : -4.920
+
+Income:
+  Cluster Mean   : 471.969
+  Overall Mean   : 300.001
+  Difference     : 171.968
+  Z-Score        : 2.431
+
+HDI_2021:
+  Cluster Mean   : 0.798
+  Overall Mean   : 0.654
+  Difference     : 0.144
+  Z-Score        : 1.788
+
+Percent Agriculture:
+  Cluster Mean   : 2.180
+  Overall Mean   : 38.262
+  Difference     : -36.083
+  Z-Score        : -1.700
+
+HVI:
+  Cluster Mean   : -4.227
+  Overall Mean   : 0.032
+  Difference     : -4.259
+  Z-Score        : -1.618
+
+Agricultural Land:
+  Cluster Mean   : 0.154
+  Overall Mean   : 0.510
+  Difference     : -0.356
+  Z-Score        : -1.323
+
+Employment:
+  Cluster Mean   : 88.104
+  Overall Mean   : 91.022
+  Difference     : -2.919
+  Z-Score        : -0.851
+
+Household Size:
+  Cluster Mean   : 3.923
+  Overall Mean   : 4.314
+  Difference     : -0.391
+  Z-Score        : -0.640
+
+Insured Farmers:
+  Cluster Mean   : 635.038
+  Overall Mean   : 1710.182
+  Difference     : -1075.144
+  Z-Score        : -0.570
+
+Forest Cover:
+  Cluster Mean   : 0.026
+  Overall Mean   : 0.131
+  Difference     : -0.105
+  Z-Score        : -0.538
+
+Area_SQKM:
+  Cluster Mean   : 251.198
+  Overall Mean   : 179.621
+  Difference     : 71.577
+  Z-Score        : 0.347
+
+Agricultural Cooperative Count:
+  Cluster Mean   : 2.500
+  Overall Mean   : 1.545
+  Difference     : 0.955
+  Z-Score        : 0.338
+
+Agricultural Tenure:
+  Cluster Mean   : 19.819
+  Overall Mean   : 21.497
+  Difference     : -1.678
+  Z-Score        : -0.311
+
+Computed Production:
+  Cluster Mean   : 137693.625
+  Overall Mean   : 100418.215
+  Difference     : 37275.410
+  Z-Score        : 0.200
+
+==================================================
+Summary of Top 3 Standout Variables per Cluster (Layman Terms)
+==================================================
+
+Cluster 1: Low HDI_2021, High HVI, High Agricultural Land, Low Income, Low Forest Cover
+Cluster 2: High Forest Cover, High Area_SQKM, Low Agricultural Land, High Computed Production, High Percent Agriculture
+Cluster 3: High HDI_2021, High Income, Low Percent Agriculture, Low HVI, Low Employment
+Cluster 4: High Households, High Labor Force, High Population, High Market Count, Low Food Supply Demand Ratio
